@@ -1,0 +1,13 @@
+{
+  "name": "image-compressor",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node compress.js"
+  },
+  "dependencies": {
+    "chokidar": "^5.0.0",
+    "minimist": "^1.2.8",
+    "sharp": "^0.33.5"
+  }
+}
